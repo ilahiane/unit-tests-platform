@@ -1,0 +1,32 @@
+[
+  {
+    "unit_id": 1,
+    "type": "TF",
+    "statement": "La Terre tourne autour du Soleil.",
+    "options": null,
+    "correct_answer": { "value": true },
+    "explanation": "C'est une affirmation correcte.",
+    "image_url": null,
+    "is_active": true
+  },
+  {
+    "unit_id": 1,
+    "type": "SINGLE",
+    "statement": "Choisir la bonne réponse.",
+    "options": { "choices": ["A", "B", "C", "D"] },
+    "correct_answer": { "value": "B" },
+    "explanation": "B est correct.",
+    "image_url": null,
+    "is_active": true
+  },
+  {
+    "unit_id": 1,
+    "type": "MULTI",
+    "statement": "Sélectionner toutes les réponses correctes.",
+    "options": { "choices": ["A", "B", "C", "D"] },
+    "correct_answer": { "values": ["A", "D"] },
+    "explanation": "A et D sont correctes.",
+    "image_url": null,
+    "is_active": true
+  }
+]

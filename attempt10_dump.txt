@@ -1,0 +1,24 @@
+ order_index | question_id |    part     |  type  |                       statement                        |       correct_answer        |     student_answer     | is_correct 
+-------------+-------------+-------------+--------+--------------------------------------------------------+-----------------------------+------------------------+------------
+           1 |          33 | (sans part) | SINGLE | Dans "Les enfants jouent", le verbe est :              | {"value": "C"}              | {"value": "B"}         | f
+           2 |          31 | (sans part) | SINGLE | Quel mot est un nom ?                                  | {"value": "C"}              | {"value": "C"}         | t
+           3 |          36 | (sans part) | MULTI  | Choisis les verbes :                                   | {"values": ["A", "C"]}      | {"values": ["C", "A"]} | t
+           4 |          40 | (sans part) | SINGLE | Dans "Je mange", le sujet est :                        | {"value": "A"}              |                        | 
+           5 |          27 | (sans part) | TF     | Le point (.) peut terminer une phrase déclarative.     | {"value": true}             |                        | 
+           6 |          32 | (sans part) | SINGLE | Quel signe termine une question ?                      | {"value": "B"}              |                        | 
+           7 |          28 | (sans part) | TF     | Le mot "chat" est un verbe.                            | {"value": false}            |                        | 
+           8 |          44 | (sans part) | SINGLE | Dans "Il joue.", quel est le verbe ?                   | {"value": "B"}              |                        | 
+           9 |          30 | (sans part) | SINGLE | Quelle est la bonne écriture ?                         | {"value": "A"}              |                        | 
+          10 |          35 | (sans part) | MULTI  | Choisis les noms :                                     | {"values": ["A", "C"]}      |                        | 
+          11 |          38 | (sans part) | MULTI  | Choisis les adjectifs :                                | {"values": ["A", "C"]}      |                        | 
+          12 |          29 | (sans part) | TF     | On met une majuscule au début d’une phrase.            | {"value": true}             |                        | 
+          13 |          43 | (sans part) | SINGLE | Quel mot est un verbe ?                                | {"value": "B"}              |                        | 
+          14 |          37 | (sans part) | MULTI  | Quels sont des signes de ponctuation ?                 | {"values": ["A", "B", "C"]} |                        | 
+          15 |          25 | (sans part) | TF     | Le verbe "être" est un verbe.                          | {"value": true}             |                        | 
+          16 |          34 | (sans part) | SINGLE | Le pluriel de "cheval" est :                           | {"value": "B"}              |                        | 
+          17 |          39 | (sans part) | MULTI  | Choisis les mots au pluriel :                          | {"values": ["A", "C"]}      |                        | 
+          18 |          41 | (sans part) | SINGLE | Quel est le féminin de "petit" ?                       | {"value": "A"}              |                        | 
+          19 |          42 | (sans part) | SINGLE | Quel est le contraire de "grand" ?                     | {"value": "B"}              |                        | 
+          20 |          26 | (sans part) | TF     | Une phrase commence toujours par une lettre minuscule. | {"value": false}            |                        | 
+(20 rows)
+

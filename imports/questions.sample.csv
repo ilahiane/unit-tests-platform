@@ -1,0 +1,4 @@
+unit_id,type,statement,choices,correct_value,correct_values,explanation,image_url,is_active
+1,TF,"La Terre tourne autour du Soleil.",,,,"C'est vrai.",,true
+1,SINGLE,"Choisir la bonne réponse.","A|B|C|D","B",,"B est correct.",,true
+1,MULTI,"Sélectionner toutes les réponses correctes.","A|B|C|D",,"A|D","A et D sont correctes.",,true
