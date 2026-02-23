@@ -27,6 +27,9 @@ Thumbs.db
 # Logs
 *.log
 
-# Docker volumes (si tu en as)
+# Docker data
 pgdata/
 data/
+
+# Optional local dumps
+attempt10_dump.txt
